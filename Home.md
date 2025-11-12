@@ -129,7 +129,7 @@ Topicos_Tel_P2/
 │   └── admin_controller.py
 └── templates/                  # Plantillas HTML
     └── home.html
-
+```
 
 # Objetivo 4
 
@@ -138,7 +138,7 @@ EKS.
 Se crea una imagen de docker (link al repositorio: https://hub.docker.com/r/sammy0/p2tele)
 
 se crea un cluster de eks al que sube la imagen, este se la manda a sus nodos los cuales corren los procesos de la imagen de forma distribuida.
-
+```
 Dockerfile usada:
 
 # Usa una imagen oficial de Python
@@ -158,6 +158,6 @@ EXPOSE 5000
 
 # Comando para correr la app
 CMD ["python", "app.py"]
-
+```
 
 
