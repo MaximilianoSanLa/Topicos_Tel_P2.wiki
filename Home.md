@@ -2,13 +2,15 @@
 
 Aplicación de librería desarrollada con Flask, MySQL y Docker.
 
+Objetivo 1
+
 ## Requisitos previos
 
 - Docker y Docker Compose instalados
 - Servidor MySQL configurado
 - Python 3.10+
 
-## Configuración
+## Configuración MV de la APP
 
 1. Clona el repositorio:
 ```bash
@@ -101,27 +103,7 @@ Para obtener tu IP pública:
 curl ifconfig.me
 ```
 
-## Comandos útiles
-
-### Detener la aplicación:
-```bash
-docker-compose -f docker-compose.prod.yml down
-```
-
-### Reconstruir y reiniciar:
-```bash
-docker-compose -f docker-compose.prod.yml up --build -d
-```
-
-### Ver logs en tiempo real:
-```bash
-docker-compose -f docker-compose.prod.yml logs -f
-```
-
-### Limpiar el sistema Docker:
-```bash
-docker system prune -f
-```
+Para Objetivo 1 y en los demás Objetivos cambia 
 
 ## Estructura del proyecto
 ```
@@ -147,30 +129,6 @@ Topicos_Tel_P2/
 │   └── admin_controller.py
 └── templates/                  # Plantillas HTML
     └── home.html
-```
 
-## Solución de problemas
 
-### Error de conexión a MySQL:
-```bash
-# Verificar conectividad
-mysql -h 172.31.25.142 -u bookstore_user -p
 
-# Verificar que MySQL esté escuchando
-ssh ubuntu@172.31.25.142
-sudo netstat -tlnp | grep mysql
-```
-
-### Contenedor se reinicia constantemente:
-```bash
-# Ver logs detallados
-docker-compose -f docker-compose.prod.yml logs -f flaskapp
-```
-
-## Licencia
-
-[Especifica tu licencia aquí]
-
-## Autor
-
-[Tu nombre]
