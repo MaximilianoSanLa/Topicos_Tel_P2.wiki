@@ -1,8 +1,8 @@
 # Bookstore Flask Application
 
-Aplicación de librería desarrollada con Flask, MySQL y Docker.
 
-Objetivo 1
+
+# Objetivo 1
 
 ## Requisitos previos
 
